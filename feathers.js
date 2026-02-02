@@ -1,5 +1,5 @@
 const leafCount = 15; 
-const featherImg = "f105c445c510a6bb06edb780a8874ce8.jpg"; 
+const featherImg = "https://raw.githubusercontent.com/irisjhonresti-gif/blogger-effects/main/f105c445c510a6bb06edb780a8874ce8.jpg"; 
 
 function createFeather() {
     const feather = document.createElement('img');

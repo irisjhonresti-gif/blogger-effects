@@ -1,4 +1,4 @@
-const leafCount = 15; 
+const leafCount = 7; 
 const featherImg = "const featherImg = "https://cdn.jsdelivr.net/gh/irisjhonresti-gif/blogger-effects@main/8c2b76f7-b787-4ab7-9b51-d3d6ba693508.png"; 
 
 function createFeather() {
@@ -15,7 +15,7 @@ function createFeather() {
 
     let angle = 0;
     let pos = -50;
-    const speed = Math.random() * 1.5 + 0.5;
+    const speed = Math.random() * 0.5 + 0.2;
 
     function fall() {
         pos += speed;
